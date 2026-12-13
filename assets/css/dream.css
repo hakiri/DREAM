@@ -522,3 +522,4 @@ a.wp:hover { box-shadow: 0 0 0 2px var(--c); }
 .dts-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: start; }
 .dts-panels > div + div { border-left: 1px solid var(--rule); padding-left: 1.25rem; }
 @media (max-width: 720px) { .dts-panels { grid-template-columns: 1fr; } .dts-panels > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 1rem; } }
+.foot-role { display: block; font-size: .78rem; font-weight: 600; color: var(--turq); margin-bottom: .1rem; }
