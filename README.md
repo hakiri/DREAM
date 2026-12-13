@@ -1,5 +1,4 @@
 # DREAM project website
-DREAM Website: https://hakiri.github.io/DREAM/
 
 Static website of the DREAM project (PHC Utique 23G1411): *Distributed Intelligent Networks for Inclusive, Resilient and Adaptive Agriculture in the Mediterranean Basin*.
 
