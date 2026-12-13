@@ -517,3 +517,8 @@ a.wp:hover { box-shadow: 0 0 0 2px var(--c); }
 .fund-text p:last-child { margin-bottom: 0; }
 .fund-text strong { color: var(--ink); }
 @media (max-width: 900px) { .funding .wrap { grid-template-columns: 1fr; } }
+
+/* DtS-IoT vector figure */
+.dts-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: start; }
+.dts-panels > div + div { border-left: 1px solid var(--rule); padding-left: 1.25rem; }
+@media (max-width: 720px) { .dts-panels { grid-template-columns: 1fr; } .dts-panels > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 1rem; } }
